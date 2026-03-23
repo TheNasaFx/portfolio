@@ -1,9 +1,9 @@
-# mohitvirli.github.io
-Hello there! I'm Mohit Virli, frontend engineer by profession, a creative at heart.
+# Nasanjargal's Portfolio
+Hello there! I'm Nasanjargal (Jack), a Fullstack Developer, Machine Learning Engineer & Computer Scientist.
 
-This the updated version of my personal website which is now in 3D. LFG!
+This is my personal portfolio website built with 3D elements. LFG!
 
-Checkout the live version at [mohitvirli.github.io](https://mohitvirli.github.io/)
+Checkout my GitHub at [github.com/TheNasaFx](https://github.com/TheNasaFx)
 
 ## Tech Stack
 
@@ -14,6 +14,7 @@ Checkout the live version at [mohitvirli.github.io](https://mohitvirli.github.io
 - GSAP
 - Zustand
 - Tailwind
+- Go, Python, Vue.js, Nuxt.js
 
 ## Preview
 Some of the sample images from the app. Better to check it out live!

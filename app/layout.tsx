@@ -14,12 +14,12 @@ const vercettiFont = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Mohit Virli ✌️",
-  description: "A frontend developer by profession, a creative at heart.",
-  keywords: "Mohit Virli, Frontend Engineer, React Developer, Three.js, Creative Developer, Web Development, Angular, JavaScript, TypeScript, Portfolio",
-  authors: [{ name: "Mohit Virli" }],
-  creator: "Mohit Virli",
-  publisher: "Mohit Virli",
+  title: "Nasanjargal (Jack) ✌️",
+  description: "Fullstack Developer, Machine Learning Engineer & Computer Scientist.",
+  keywords: "Nasanjargal, Jack, Fullstack Developer, Computer Scientist, Machine Learning, Go, Golang, Vue.js, Nuxt.js, Python, TypeScript, JavaScript, React, Node.js, PostgreSQL, MongoDB, Docker, Kubernetes, AWS, Portfolio",
+  authors: [{ name: "Nasanjargal (Jack)" }],
+  creator: "Nasanjargal",
+  publisher: "Nasanjargal",
   formatDetection: {
     email: false,
     address: false,
@@ -36,17 +36,17 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
-    url: "https://mohitvirli.github.io",
-    siteName: "Mohit Virli's Portfolio",
+    title: "Nasanjargal (Jack) - Fullstack Developer & Computer Scientist",
+    description: "Fullstack Developer, Machine Learning Engineer & Computer Scientist.",
+    url: "https://github.com/TheNasaFx",
+    siteName: "Nasanjargal's Portfolio",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
+    title: "Nasanjargal (Jack) - Fullstack Developer & Computer Scientist",
+    description: "Fullstack Developer, Machine Learning Engineer & Computer Scientist.",
   },
   verification: {
     google: "GsRYY-ivL0F_VKkfs5KAeToliqz0gCrRAJKKmFkAxBA",
